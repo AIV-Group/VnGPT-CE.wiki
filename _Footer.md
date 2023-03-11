@@ -1,1 +1,1 @@
-By AIVGROUP
+By AIV Group
