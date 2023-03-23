@@ -1,4 +1,4 @@
-> Chức năng được sử dụng khi truy cập bản demo của VnGPT hoặc đăng nhập tài khoản chính thức của VnGPT
+Chức năng được sử dụng khi truy cập bản demo của VnGPT hoặc đăng nhập tài khoản chính thức của VnGPT
 
 **Bước 1:** Chọn chức năng “ChatGPT”
 ![image](https://user-images.githubusercontent.com/43605993/226846086-fba10eea-4e8b-4d22-970a-2ab454b98d25.png)
