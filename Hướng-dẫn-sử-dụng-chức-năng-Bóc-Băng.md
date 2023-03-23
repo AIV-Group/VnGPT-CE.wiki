@@ -1,4 +1,4 @@
-Khi đã đăng nhập vào hệ thống
+Chức năng được sử dụng khi truy cập bản demo của VnGPT hoặc đăng nhập tài khoản chính thức của VnGPT
 
 **Bước 1:** Chọn “**Bóc Băng Youtube**”
 
