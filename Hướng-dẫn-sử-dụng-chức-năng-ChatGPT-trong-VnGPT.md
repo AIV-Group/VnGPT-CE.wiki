@@ -1,4 +1,3 @@
-![image](https://user-images.githubusercontent.com/43605993/226845729-b0219674-aa42-47dd-a39d-ff0020020ae4.png)
 > Chức năng được sử dụng khi truy cập bản demo của VnGPT hoặc đăng nhập tài khoản chính thức của VnGPT
 
 **Bước 1:** Chọn chức năng “ChatGPT”
@@ -21,11 +20,3 @@ _Chú thích:_ Là chi phí mỗi lần hỏi đáp với chatbot (Số lượng
 
 
 _Lưu ý:_ Người dùng khi chat xong có thể xoá lịch sử chat bằng cách chọn vào **“Xoá lịch sử chat”**
-
-
-
-
-
-
-
-![image](https://user-images.githubusercontent.com/43605993/226847353-aff8e948-c6b1-4eff-88ec-b644ad4b698b.png)
